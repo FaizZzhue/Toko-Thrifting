@@ -1,20 +1,21 @@
-import bgAbout from "../../assets/bg-hero.jpg";
+import bgAbout from "@/assets/bg-hero.jpg";
 
 export const AboutSection = () => {
     return (
-        <section>
-            <div className="relative w-full h-screen">
-                <img
-                    src={bgAbout}
-                    alt="Background About"
-                    className="w-full h-full object-cover"
-                />
-
-                <div className="absolute top-0 left-0 w-full h-full flex items-center justify-center bg-black/50">
-                    <h1 className="text-white text-4xl font-bold animate-fade-in"> About Thrift Heaven</h1>
-                </div>
-
+        <section className="relative h-[60vh] min-h-[380px] w-full pt-16">
+            <img
+                src={bgAbout}
+                alt="Curated racks of vintage clothing at Thrift Heaven"
+                className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/55 px-4 text-center">
+                <h1 className="text-4xl md:text-5xl font-bold text-white animate-fade-in">
+                    About Thrift Heaven
+                </h1>
+                <p className="mt-3 max-w-xl text-base md:text-lg text-white/85">
+                    Giving iconic streetwear and vintage staples a second life.
+                </p>
             </div>
         </section>
-    )
-}
+    );
+};

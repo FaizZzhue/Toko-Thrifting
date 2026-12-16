@@ -1,13 +1,19 @@
-
+import { useState } from "react";
+import { INITIAL_TESTIMONIALS } from "@/constants/testimonials";
+import { ReviewGridSection } from "@/components/review/ReviewGridSection";
+import { ReviewFormSection } from "@/components/review/ReviewFormSection";
 
 export const Review = () => {
+    const [reviews, setReviews] = useState(INITIAL_TESTIMONIALS);
+
+    const handleAddReview = (newReview) => {
+        setReviews((prev) => [newReview, ...prev]);
+    };
+
     return (
-        <main className="relative min-h-screen overflow-x-hidden">
-            <div className="absolute inset-0 left-1/2 transform -translate-x-1/2 w-[500px] h-[500px] bg-gradient-to-br from-[#8B4513]/50 to-orange-400/20 rounded-full blur-[100px] -z-10" />
-            <div className="overflow-hidden">
-                <div>
-                </div>
-            </div>
+        <main className="min-h-screen overflow-x-hidden pt-20">
+            <ReviewGridSection reviews={reviews} />
+            <ReviewFormSection onAddReview={handleAddReview} />
         </main>
     );
 };

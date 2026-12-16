@@ -1,63 +1,72 @@
 import { useState } from "react";
-import { 
-    FiSearch, 
-    FiX, 
-    FiArrowRight,
-} from "react-icons/fi";
-
+import { Link, useNavigate } from "react-router-dom";
+import { FiArrowRight, FiSearch, FiX } from "react-icons/fi";
 
 export const HeroSection = () => {
+    const [searchQuery, setSearchQuery] = useState("");
+    const navigate = useNavigate();
 
-    const [searchValue, setSearchValue] = useState("");
+    const handleSearchSubmit = (event) => {
+        event.preventDefault();
+        const trimmed = searchQuery.trim();
+        navigate(trimmed ? `/product?q=${encodeURIComponent(trimmed)}` : "/product");
+    };
 
     return (
-        <section 
-            id="Hero"
-            className="relative min-h-screen flex flex-col items-center justify-center px-4"
+        <section
+            id="hero"
+            className="relative flex min-h-screen flex-col items-center justify-center bg-warm-surface/60 px-4 pt-20"
         >
-            {/* <div className="absolute inset-0 bg-[url('/assets/bg-hero.jpg')] bg-cover bg-center brightness-15" /> */}
-            <div className="container max-w-4xl mx-auto text-center z-10">
-                <div className="space-y-4">
-                    <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-                        <span className="opacity-0 animate-fade-in"> Customer 
-                            <span className="text-first"> Showcase </span>  
-                        </span>
+            <div className="container max-w-4xl mx-auto text-center">
+                <div className="space-y-5">
+                    <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-foreground opacity-0 animate-fade-in">
+                        Curated Thrift <span className="text-first">Showcase</span>
                     </h1>
-                    <div className="container flex items-center gap-2 w-fit px-4 py-2 rounded-full hover:bg-slate-100 transition-colors cursor-pointer animate-fade-in group">
-                        <span className="text-lg text-first font-medium hover:text-black">
-                            Find your dream item
-                        </span>
-                        <button className="text-lg text-first cursor-pointer hover:text-black">
-                            <FiArrowRight />
-                        </button>
-                    </div>
 
-                    <div className="flex gap-3 pt-4 justify-center opacity-0  animate-fade-in-delay-2">
-                        <div className="relative w-full max-w-md">
-                            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500">
-                                <FiSearch size={18}/>
-                            </span>
-                            <input 
-                                type="text" 
-                                placeholder="Search Product" 
-                                value={searchValue}
-                                onChange={(e) => setSearchValue(e.target.value)}
-                                className="w-full pl-10 pr-10 py-2 bg-gray-100 rounded-full focus:outline-none focus:border-first focus:ring-2 focus:ring-first transition-all"
-                            /> 
-                            {searchValue && (
+                    <Link
+                        to="/product"
+                        className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-lg font-medium text-first transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-link"
+                    >
+                        <span>Find your dream item</span>
+                        <FiArrowRight aria-hidden="true" />
+                    </Link>
+
+                    <form
+                        onSubmit={handleSearchSubmit}
+                        className="flex flex-col sm:flex-row gap-3 pt-4 justify-center opacity-0 animate-fade-in-delay-2"
+                    >
+                        <div className="relative w-full sm:max-w-md">
+                            <label htmlFor="hero-product-search" className="sr-only">
+                                Search thrift products
+                            </label>
+                            <FiSearch
+                                aria-hidden="true"
+                                className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground"
+                                size={18}
+                            />
+                            <input
+                                id="hero-product-search"
+                                type="text"
+                                placeholder="Search jackets, shoes, caps..."
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                className="w-full rounded-full border border-border bg-background py-2.5 pl-11 pr-10 text-foreground placeholder:text-muted-foreground transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-link"
+                            />
+                            {searchQuery && (
                                 <button
-                                    onClick={() => setSearchValue("")}
-                                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-black focus:outline-none"
+                                    type="button"
+                                    onClick={() => setSearchQuery("")}
+                                    aria-label="Clear search query"
+                                    className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-link"
                                 >
-                                    <FiX size={18} />
+                                    <FiX aria-hidden="true" size={18} />
                                 </button>
                             )}
                         </div>
-
-                        <a href="#Product" className="click-button ">
-                            →
-                        </a>
-                    </div>
+                        <button type="submit" aria-label="Search products" className="click-button">
+                            Search
+                        </button>
+                    </form>
                 </div>
             </div>
         </section>

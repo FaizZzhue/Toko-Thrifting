@@ -1,16 +1,13 @@
-import { AboutSection } from "../components/about/AboutSection";
-import { StorySection } from "../components/about/StorySection";
-import { VisionSection } from "../components/about/VisionSection";
-
+import { AboutSection } from "@/components/about/AboutSection";
+import { VisionSection } from "@/components/about/VisionSection";
+import { StorySection } from "@/components/about/StorySection";
 
 export const About = () => {
     return (
-        <main>
-            <div>
-                <AboutSection />
-                <VisionSection />
-                <StorySection />
-            </div>
+        <main className="min-h-screen overflow-x-hidden">
+            <AboutSection />
+            <VisionSection />
+            <StorySection />
         </main>
     );
 };
