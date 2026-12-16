@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thriftheaven.id/sitemap.xml

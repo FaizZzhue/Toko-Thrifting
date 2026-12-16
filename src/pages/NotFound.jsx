@@ -1,6 +1,12 @@
 import { Link } from "react-router-dom";
+import { usePageMeta } from "@/hooks/usePageMeta";
 
 export const NotFound = () => {
+    usePageMeta({
+        title: "Page Not Found",
+        description: "The page you requested could not be found on Thrift Heaven.",
+    });
+
     return (
         <main className="flex min-h-[70vh] flex-col items-center justify-center px-4 pt-24 text-center">
             <p className="text-sm font-semibold uppercase tracking-wide text-link">Error 404</p>
