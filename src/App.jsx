@@ -1,36 +1,22 @@
-import { 
-  BrowserRouter,
-  Route,
-  Routes
-} from "react-router-dom";
-import { Home } from "./pages/Home";
-import { NotFound } from "./pages/NotFound";
-import { Navbar } from "./components/NavBar";
-import { About } from "./pages/About";
-import { Product } from "./pages/Product";
-import { Review } from "./pages/Review";
-import { Contact } from "./pages/Contact";
-import { Footer } from "./components/Footer";
-import { ScrollToTop } from "./components/ScrollToTop";
+import { BrowserRouter } from "react-router-dom";
+import { Navbar } from "@/components/layout/NavBar";
+import { Footer } from "@/components/layout/Footer";
+import { ScrollToTop } from "@/components/layout/ScrollToTop";
+import { AppRoutes } from "@/routes/AppRoutes";
 
 function App() {
-  return (
-    <>
-      <BrowserRouter>
-        <ScrollToTop />
-        <Navbar />
-        <Routes>
-          <Route path="/Hero" element={<Home />} />
-          <Route path="/About" element={<About />} />
-          <Route path="/Product" element={<Product />} />
-          <Route path="/Review" element={<Review />} />
-          <Route path="/Contact" element={<Contact />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-        <Footer />
-      </BrowserRouter>
-    </>
-  )
+    return (
+        <BrowserRouter>
+            <ScrollToTop />
+            <div className="flex min-h-screen flex-col">
+                <Navbar />
+                <div className="flex-1">
+                    <AppRoutes />
+                </div>
+                <Footer />
+            </div>
+        </BrowserRouter>
+    );
 }
 
-export default App
+export default App;
