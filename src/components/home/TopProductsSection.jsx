@@ -5,7 +5,7 @@ import { PRODUCTS, formatRupiah } from "@/constants/products";
 function FeaturedProductCard({ product }) {
     return (
         <Link
-            to={`/product?q=${encodeURIComponent(product.title)}`}
+            to={`/product/${product.id}`}
             className="group flex w-full flex-col items-center rounded-xl border border-border bg-card p-4 transition-colors hover:border-link focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-link"
         >
             <img

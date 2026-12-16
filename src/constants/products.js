@@ -10,6 +10,8 @@ import pleatedChinosImg from "@/assets/product/vintage-pleated-chino-trousers.we
 import leatherBomberImg from "@/assets/product/vintage-leather-bomber-jacket.webp";
 import canvasMessengerImg from "@/assets/product/vintage-canvas-messenger-bag.webp";
 
+export const STORE_WHATSAPP_NUMBER = "6281234567890";
+
 export const PRODUCT_CATEGORIES = [
     "All",
     "Tops",
@@ -20,6 +22,13 @@ export const PRODUCT_CATEGORIES = [
     "Accessories",
 ];
 
+export const SORT_OPTIONS = [
+    { value: "featured", label: "Featured" },
+    { value: "price-asc", label: "Price: Low to High" },
+    { value: "price-desc", label: "Price: High to Low" },
+    { value: "rating-desc", label: "Top Rated" },
+];
+
 // TODO(BE): Replace static catalog with GET /api/products; see docs/API-CONTRACT.md
 export const PRODUCTS = [
     {
@@ -28,12 +37,16 @@ export const PRODUCTS = [
         alt: "1990s vintage faded charcoal heavyweight cotton graphic t-shirt",
         title: "90s Washed Graphic Tee",
         category: "Tops",
+        era: "1990s",
         material: "Heavyweight Cotton",
         color: "Charcoal",
         size: "L",
+        measurements: "Chest 56 cm · Length 72 cm",
         condition: "9/10 Vintage",
+        conditionNotes: "Natural sun-fade wash and light graphic crackle; no holes or stains.",
         price: 215000,
         rating: 4.9,
+        stock: 1,
         featured: true,
     },
     {
@@ -42,12 +55,16 @@ export const PRODUCTS = [
         alt: "Vintage 1990s olive-brown heavyweight corduroy button-up overshirt",
         title: "90s Corduroy Work Overshirt",
         category: "Tops",
+        era: "1990s",
         material: "Heavyweight Corduroy",
         color: "Olive Brown",
         size: "XL",
+        measurements: "Chest 60 cm · Length 75 cm",
         condition: "9/10 Mint",
+        conditionNotes: "Plush wide-wale corduroy with all original brass buttons intact.",
         price: 345000,
         rating: 4.8,
+        stock: 1,
         featured: true,
     },
     {
@@ -56,12 +73,16 @@ export const PRODUCTS = [
         alt: "Vintage 1990s faded indigo straight-leg selvedge denim jeans",
         title: "90s Selvedge Straight Jeans",
         category: "Bottoms",
+        era: "1990s",
         material: "Selvedge Denim",
         color: "Faded Indigo",
         size: "32",
+        measurements: "Waist 82 cm · Outseam 104 cm · Leg Opening 21 cm",
         condition: "8.5/10 Vintage",
+        conditionNotes: "Authentic whiskering and honeycombs; clean hems with selvedge ID.",
         price: 420000,
         rating: 4.9,
+        stock: 1,
         featured: true,
     },
     {
@@ -70,12 +91,16 @@ export const PRODUCTS = [
         alt: "Vintage 1980s khaki double-pleated wide-leg cotton twill chino trousers",
         title: "80s Pleated Twill Chinos",
         category: "Bottoms",
+        era: "1980s",
         material: "Cotton Twill",
         color: "Khaki",
         size: "31",
+        measurements: "Waist 79 cm · Outseam 102 cm · Leg Opening 22 cm",
         condition: "9/10 Clean",
+        conditionNotes: "Soft broken-in twill with crisp double pleats and working brass zip.",
         price: 275000,
         rating: 4.7,
+        stock: 1,
         featured: false,
     },
     {
@@ -84,12 +109,16 @@ export const PRODUCTS = [
         alt: "Vintage 1990s distressed dark brown leather bomber jacket",
         title: "90s Distressed Leather Bomber",
         category: "Outerwear",
+        era: "1990s",
         material: "Genuine Leather",
         color: "Dark Brown",
         size: "L",
+        measurements: "Chest 59 cm · Length 67 cm · Sleeve 63 cm",
         condition: "8.5/10 Patina",
+        conditionNotes: "Supple aged cowhide with rich patina; ribbed cuffs and lining clean.",
         price: 790000,
         rating: 5.0,
+        stock: 1,
         featured: true,
     },
     {
@@ -98,12 +127,16 @@ export const PRODUCTS = [
         alt: "Vintage washed olive canvas messenger bag with brown leather straps",
         title: "Vintage Canvas Messenger Bag",
         category: "Accessories",
+        era: "1990s",
         material: "Washed Canvas & Leather",
         color: "Olive",
         size: "One Size",
+        measurements: "Width 38 cm · Height 29 cm · Depth 11 cm",
         condition: "9/10 Vintage",
+        conditionNotes: "Thick waxed canvas with conditioned leather straps and solid brass buckles.",
         price: 310000,
         rating: 4.8,
+        stock: 1,
         featured: true,
     },
     {
@@ -112,12 +145,16 @@ export const PRODUCTS = [
         alt: "Pre-loved Nike Air Jordan Retro blue sneakers",
         title: "Nike Air Jordan Retro",
         category: "Shoes",
+        era: "2010s",
         material: "Leather Upper",
         color: "Blue",
         size: "EU 42",
+        measurements: "Insole 26.5 cm",
         condition: "9/10 Mint",
+        conditionNotes: "Minimal toe-box creasing, clean midsole, plenty of outsole grip left.",
         price: 850000,
         rating: 5.0,
+        stock: 1,
         featured: false,
     },
     {
@@ -126,12 +163,16 @@ export const PRODUCTS = [
         alt: "Secondhand Stussy x Nike white graphic cotton t-shirt",
         title: "Stussy x Nike Graphic Tee",
         category: "Tops",
+        era: "2010s",
         material: "Combed Cotton",
         color: "White",
         size: "L",
+        measurements: "Chest 55 cm · Length 71 cm",
         condition: "8.5/10 Clean",
+        conditionNotes: "Crisp collar rib and sharp print; freshly laundered and steamed.",
         price: 320000,
         rating: 4.5,
+        stock: 1,
         featured: false,
     },
     {
@@ -140,12 +181,16 @@ export const PRODUCTS = [
         alt: "Vintage New Era black cotton twill baseball cap",
         title: "New Era Vintage Cap",
         category: "Headwear",
+        era: "2000s",
         material: "Cotton Twill",
         color: "Black",
         size: "One Size",
+        measurements: "Adjustable strap (55–61 cm)",
         condition: "9/10 Mint",
+        conditionNotes: "Structured crown and clean sweatband with crisp front embroidery.",
         price: 185000,
         rating: 4.6,
+        stock: 1,
         featured: false,
     },
     {
@@ -154,12 +199,16 @@ export const PRODUCTS = [
         alt: "Pre-loved vintage brown camo ripstop cargo pants",
         title: "Vintage Camo Cargo Pants",
         category: "Bottoms",
+        era: "1990s",
         material: "Ripstop Cotton",
         color: "Brown",
         size: "32",
+        measurements: "Waist 82 cm · Outseam 105 cm",
         condition: "8.5/10 Clean",
+        conditionNotes: "Durable military ripstop with intact cargo pocket snaps and drawstrings.",
         price: 290000,
         rating: 4.7,
+        stock: 1,
         featured: false,
     },
     {
@@ -168,12 +217,16 @@ export const PRODUCTS = [
         alt: "Vintage Carhartt purple duck canvas workwear jacket",
         title: "Carhartt Workwear Jacket",
         category: "Outerwear",
+        era: "1990s",
         material: "Duck Canvas",
         color: "Purple",
         size: "XL",
+        measurements: "Chest 63 cm · Length 70 cm",
         condition: "9/10 Mint",
+        conditionNotes: "Rare faded plum duck canvas with heavy-duty zipper and warm lining.",
         price: 675000,
         rating: 4.8,
+        stock: 1,
         featured: false,
     },
 ];
@@ -184,4 +237,19 @@ export function formatRupiah(amount) {
         currency: "IDR",
         maximumFractionDigits: 0,
     }).format(amount);
+}
+
+export function buildWhatsAppCheckoutUrl(items) {
+    const lines = items.map(
+        (item, index) => `${index + 1}. ${item.title} (${item.size}) — ${formatRupiah(item.price)}`
+    );
+    const total = items.reduce((sum, item) => sum + item.price, 0);
+    const message = [
+        "Halo Thrift Heaven, saya ingin pesan item vintage berikut:",
+        ...lines,
+        "",
+        `Total: ${formatRupiah(total)}`,
+        "Apakah item di atas masih tersedia?",
+    ].join("\n");
+    return `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
