@@ -1,16 +1,22 @@
-<<<<<<< HEAD
-# React + Vite
+# Thrift Heaven (Toko Thrifting)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend storefront web application for **Thrift Heaven**, built with React 19, Vite 6, Tailwind CSS v4, shadcn/ui, and React Router v7.
 
-Currently, two official plugins are available:
+## Scripts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev      # Start local Vite dev server
+npm run lint     # Run ESLint across the repository
+npm run build    # Create production bundle in dist/
+npm run preview  # Preview the production build locally
+```
 
-## Expanding the ESLint configuration
+## Routes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# build-project-with-react
->>>>>>> 6ea024b4c00601d96b311067fb28e1842b6c0bd4
+- `/` — Home (Hero search, brand marquee, purpose, how it works, top products, testimonials, newsletter)
+- `/about` — About Thrift Heaven (Story, vision & mission, store overview metrics)
+- `/product` — Curated thrift product catalog with search and category filtering
+- `/review` — Customer reviews overview and review submission form
+- `/contact` — Store contact details and inquiry form
+- `*` — 404 Not Found
