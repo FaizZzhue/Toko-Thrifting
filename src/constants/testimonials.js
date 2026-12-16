@@ -6,7 +6,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-11-12",
         text: "High-quality products, fast delivery, and friendly service. Totally satisfied shopping here!",
-        img: "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/avatars/04.png",
     },
     {
         id: 2,
@@ -14,7 +13,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-11-18",
         text: "The clothes look exactly like the pictures. Perfect fit and super comfy!",
-        img: "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/avatars/02.png",
     },
     {
         id: 3,
@@ -22,7 +20,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-11-24",
         text: "Affordable prices with premium quality! Highly recommended for fashion lovers.",
-        img: "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/avatars/03.png",
     },
     {
         id: 4,
@@ -30,7 +27,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 4,
         date: "2026-11-29",
         text: "Been shopping here multiple times and never disappointed. Great service and great items.",
-        img: "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/avatars/04.png",
     },
     {
         id: 5,
@@ -38,7 +34,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-12-02",
         text: "Neatly packed, product matches the description. Thank you, Thrift Heaven!",
-        img: "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/avatars/05.png",
     },
     {
         id: 6,
@@ -46,7 +41,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-12-05",
         text: "Customer service was very helpful when I entered the wrong address. Super thankful!",
-        img: "https://github.com/evilrabbit.png",
     },
     {
         id: 7,
@@ -54,7 +48,6 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-12-08",
         text: "So happy to get rare items in great condition. Absolutely love it!",
-        img: "https://github.com/leerob.png",
     },
     {
         id: 8,
@@ -62,6 +55,5 @@ export const INITIAL_TESTIMONIALS = [
         rating: 5,
         date: "2026-12-10",
         text: "The website is user-friendly and finding pieces by category is super fast!",
-        img: "https://github.com/shadcn.png",
     },
 ];

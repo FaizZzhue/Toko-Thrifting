@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FiFacebook, FiInstagram, FiMap, FiPhone, FiTwitter } from "react-icons/fi";
-import logo from "@/assets/Logo-preview.png";
+import logo from "@/assets/logo-preview.webp";
 import { FOOTER_SECTIONS, SOCIAL_LINKS } from "@/constants/navigation";
 
 const SOCIAL_ICON_MAP = {

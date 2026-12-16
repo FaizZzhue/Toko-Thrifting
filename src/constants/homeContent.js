@@ -1,11 +1,11 @@
-import adidas from "@/assets/brand/adidas-logo.png";
-import asics from "@/assets/brand/asics-logo.png";
-import carhartt from "@/assets/brand/Carhartt-Logo.png";
-import stussy from "@/assets/brand/stussy-logo.png";
-import nike from "@/assets/brand/nike-logo.png";
-import tnf from "@/assets/brand/North-Face-Logo.png";
-import puma from "@/assets/brand/puma-logo.png";
-import stone from "@/assets/brand/stone.png";
+import adidas from "@/assets/brand/adidas-logo.webp";
+import asics from "@/assets/brand/asics-logo.webp";
+import carhartt from "@/assets/brand/carhartt-logo.webp";
+import stussy from "@/assets/brand/stussy-logo.webp";
+import nike from "@/assets/brand/nike-logo.webp";
+import tnf from "@/assets/brand/north-face-logo.webp";
+import puma from "@/assets/brand/puma-logo.webp";
+import stone from "@/assets/brand/stone-island-logo.webp";
 
 export const BRAND_LOGOS = [
     { name: "Adidas", src: adidas },

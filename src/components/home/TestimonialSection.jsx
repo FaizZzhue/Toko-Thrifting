@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { INITIAL_TESTIMONIALS } from "@/constants/testimonials";
 
 const SLIDER_SETTINGS = {
@@ -26,8 +26,9 @@ function TestimonialCard({ review }) {
     return (
         <article className="relative mx-3 my-4 flex flex-col gap-4 rounded-xl border border-warm-border bg-warm-surface p-6">
             <Avatar className="size-11">
-                <AvatarImage src={review.img} alt={review.name} />
-                <AvatarFallback>{review.name.slice(0, 2).toUpperCase()}</AvatarFallback>
+                <AvatarFallback className="bg-first text-white text-sm font-semibold">
+                    {review.name.slice(0, 2).toUpperCase()}
+                </AvatarFallback>
             </Avatar>
             <p className="text-sm leading-relaxed text-muted-foreground">{review.text}</p>
             <h3 className="text-lg font-semibold text-foreground">{review.name}</h3>

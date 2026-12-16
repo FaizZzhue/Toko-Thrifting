@@ -1,5 +1,5 @@
 import { FiStar } from "react-icons/fi";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 function StarRatingDisplay({ rating }) {
     return (
@@ -63,8 +63,9 @@ export const ReviewGridSection = ({ reviews }) => {
                             </div>
                             <div className="flex items-center gap-3 pt-2 border-t border-border">
                                 <Avatar className="size-9">
-                                    {review.img && <AvatarImage src={review.img} alt={review.name} />}
-                                    <AvatarFallback>{review.name.slice(0, 2).toUpperCase()}</AvatarFallback>
+                                    <AvatarFallback className="bg-first text-white text-xs font-semibold">
+                                        {review.name.slice(0, 2).toUpperCase()}
+                                    </AvatarFallback>
                                 </Avatar>
                                 <span className="font-semibold text-card-foreground">{review.name}</span>
                             </div>
